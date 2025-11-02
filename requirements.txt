@@ -1,0 +1,7 @@
+landingai-ade
+python-dotenv
+flask
+flask-cors
+reportlab
+gunicorn
+google-genai
